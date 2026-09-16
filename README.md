@@ -95,5 +95,5 @@ flake8 cyclopus.py
 # References
 
 # Star History
-```bash
-```
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/cyclopus&type=Date)](https://star-history.com/#Iankulani/cyclopus&Date)
